@@ -142,6 +142,8 @@ Whether subscribers and non-subscribers show different purchasing patterns.
 Which products receive better customer ratings.
 
 How shipping preferences relate to customer spending.
+## dashboard Preview
+![Manufacturing Dashboard](images/dashboard.png)
 
 💡 Business Recommendations
 
