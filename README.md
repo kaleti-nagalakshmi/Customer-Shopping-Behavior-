@@ -26,6 +26,7 @@ Compare customer spending based on shipping types and product categories.
 Provide actionable business recommendations.
 
 ## 📂 Dataset Information
+![Dataset](images/dataset.png)
 
 Total Records: 3,900
 
