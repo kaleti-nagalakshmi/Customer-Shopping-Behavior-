@@ -75,6 +75,7 @@ Seaborn: Statistical visualization
 MySQL: SQL analysis and business queries
 
 ## 🔍 Project Workflow
+![Workflow](images/workflow.png)
 
 1. Data Loading
 
