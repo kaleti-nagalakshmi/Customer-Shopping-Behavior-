@@ -1,5 +1,5 @@
 
-🛍️ # Customer Shopping Behavior Analysis
+🛍️ ##Customer Shopping Behavior Analysis
 
 📌 ##Project Overview
 
@@ -7,13 +7,13 @@ This project focuses on analyzing customer shopping behavior to understand purch
 
 The analysis helps businesses identify customer trends, understand spending habits, and make data-driven decisions to improve customer satisfaction and business growth.
 
-🎯 ## Problem Statement
+🎯 ##Problem Statement
 
 Retail businesses generate large amounts of customer transaction data, but understanding customer purchasing patterns and preferences is important for improving business performance.
 
 This project analyzes customer shopping data to identify meaningful insights and answer important business questions.
 
-🎯 ## Project Objectives
+🎯 ##Project Objectives
 
 Analyze customer purchasing behavior and spending patterns.
 
@@ -25,7 +25,7 @@ Compare customer spending based on shipping types and product categories.
 
 Provide actionable business recommendations.
 
-📂 ## Dataset Information
+📂 ##Dataset Information
 
 Total Records: 3,900
 
@@ -59,7 +59,7 @@ Review Rating
 
 Previous Purchases
 
-🛠️ ## Tools & Technologies
+🛠️ ##Tools & Technologies
 
 Python: Data Cleaning and Exploratory Data Analysis
 
@@ -73,7 +73,7 @@ Seaborn: Statistical visualization
 
 MySQL: SQL analysis and business queries
 
-🔍 ## Project Workflow
+🔍 ##Project Workflow
 
 1. Data Loading
 
@@ -129,7 +129,7 @@ Used MySQL to answer 10 business-related questions, including:
 
 10.Age Group Revenue Analysis: What is the revenue contribution of each customer age group?
 
-📊 ## Key Business Insights
+📊 ##Key Business Insights
 
 The analysis helps understand:
 
@@ -145,7 +145,7 @@ How shipping preferences relate to customer spending.
 ## dashboard Preview
 ![Manufacturing Dashboard](images/dashboard.png)
 
-💡 ## Business Recommendations
+💡 ##Business Recommendations
 
 Develop targeted marketing strategies for different customer segments.
 
@@ -157,7 +157,7 @@ Promote highly rated products.
 
 Improve customer engagement based on shopping preferences.
 
-📁 ## Project Structure
+📁 ##Project Structure
 
 Customer-Shopping-Behavior-Analysis/
 │
@@ -166,13 +166,13 @@ Customer-Shopping-Behavior-Analysis/
 ├── SQL_Queries.sql
 └── README.md
 
-🏁 ## Conclusion
+🏁 ##Conclusion
 
 This project demonstrates how Python, Exploratory Data Analysis, and SQL can be used together to analyze customer shopping behavior.
 
 The insights gained from this analysis can help retail businesses understand their customers, improve marketing strategies, and make better data-driven business decisions.
 
-👩‍💻 ## Author
+👩‍💻 ##Author
 
 Nagalakshmi Kaleti
 
